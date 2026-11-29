@@ -1,70 +1,7 @@
 {
- "fetchedAt": 1795941553908,
+ "fetchedAt": 1795974148728,
  "source": "ForexFactory",
  "events": [
-  {
-   "t": 1795769700000,
-   "cur": "EUR",
-   "n": "German Unemployment Change",
-   "im": 1,
-   "f": "5K",
-   "p": "4K",
-   "a": ""
-  },
-  {
-   "t": 1795773900000,
-   "cur": "EUR",
-   "n": "Italian 10-y Bond Auction",
-   "im": 1,
-   "f": "",
-   "p": "4.49|1.6",
-   "a": ""
-  },
-  {
-   "t": 1795775580000,
-   "cur": "EUR",
-   "n": "Italian 10-y Bond Auction",
-   "im": 1,
-   "f": "",
-   "p": "4.49|1.6",
-   "a": ""
-  },
-  {
-   "t": 1795783200000,
-   "cur": "EUR",
-   "n": "German Buba President Nagel Speaks",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795786200000,
-   "cur": "CAD",
-   "n": "Current Account",
-   "im": 1,
-   "f": "9.5B",
-   "p": "8.8B",
-   "a": ""
-  },
-  {
-   "t": 1795786200000,
-   "cur": "USD",
-   "n": "Goods Trade Balance",
-   "im": 1,
-   "f": "-135.9B",
-   "p": "-134.9B",
-   "a": ""
-  },
-  {
-   "t": 1795786200000,
-   "cur": "USD",
-   "n": "Prelim Wholesale Inventories m/m",
-   "im": 1,
-   "f": "0.5%",
-   "p": "0.6%",
-   "a": ""
-  },
   {
    "t": 1795947300000,
    "cur": "ALL",

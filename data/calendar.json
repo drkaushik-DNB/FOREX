@@ -1,646 +1,7 @@
 {
- "fetchedAt": 1795912185627,
+ "fetchedAt": 1795941553908,
  "source": "ForexFactory",
  "events": [
-  {
-   "t": 1795383900000,
-   "cur": "NZD",
-   "n": "Core Retail Sales q/q",
-   "im": 1,
-   "f": "0.8%",
-   "p": "0.7%",
-   "a": ""
-  },
-  {
-   "t": 1795383900000,
-   "cur": "NZD",
-   "n": "Retail Sales q/q",
-   "im": 1,
-   "f": "0.5%",
-   "p": "-0.5%",
-   "a": ""
-  },
-  {
-   "t": 1795384800000,
-   "cur": "AUD",
-   "n": "Flash Manufacturing PMI",
-   "im": 1,
-   "f": "",
-   "p": "49.7",
-   "a": ""
-  },
-  {
-   "t": 1795384800000,
-   "cur": "AUD",
-   "n": "Flash Services PMI",
-   "im": 1,
-   "f": "",
-   "p": "47.8",
-   "a": ""
-  },
-  {
-   "t": 1795392000000,
-   "cur": "JPY",
-   "n": "Bank Holiday",
-   "im": 0,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795421700000,
-   "cur": "EUR",
-   "n": "French Flash Manufacturing PMI",
-   "im": 2,
-   "f": "49.8",
-   "p": "49.3",
-   "a": ""
-  },
-  {
-   "t": 1795421700000,
-   "cur": "EUR",
-   "n": "French Flash Services PMI",
-   "im": 2,
-   "f": "47.4",
-   "p": "48.4",
-   "a": ""
-  },
-  {
-   "t": 1795422600000,
-   "cur": "EUR",
-   "n": "German Flash Manufacturing PMI",
-   "im": 2,
-   "f": "54.1",
-   "p": "54.2",
-   "a": ""
-  },
-  {
-   "t": 1795422600000,
-   "cur": "EUR",
-   "n": "German Flash Services PMI",
-   "im": 2,
-   "f": "52.4",
-   "p": "51.7",
-   "a": ""
-  },
-  {
-   "t": 1795424400000,
-   "cur": "EUR",
-   "n": "Flash Manufacturing PMI",
-   "im": 1,
-   "f": "52.7",
-   "p": "52.4",
-   "a": ""
-  },
-  {
-   "t": 1795424400000,
-   "cur": "EUR",
-   "n": "Flash Services PMI",
-   "im": 1,
-   "f": "51.8",
-   "p": "51.7",
-   "a": ""
-  },
-  {
-   "t": 1795426200000,
-   "cur": "GBP",
-   "n": "Flash Manufacturing PMI",
-   "im": 2,
-   "f": "53.0",
-   "p": "52.8",
-   "a": ""
-  },
-  {
-   "t": 1795426200000,
-   "cur": "GBP",
-   "n": "Flash Services PMI",
-   "im": 2,
-   "f": "53.0",
-   "p": "53.1",
-   "a": ""
-  },
-  {
-   "t": 1795438800000,
-   "cur": "GBP",
-   "n": "MPC Member Pill Speaks",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795440720000,
-   "cur": "CAD",
-   "n": "Corporate Profits q/q",
-   "im": 1,
-   "f": "",
-   "p": "8.7%",
-   "a": ""
-  },
-  {
-   "t": 1795445100000,
-   "cur": "USD",
-   "n": "Flash Manufacturing PMI",
-   "im": 2,
-   "f": "54.5",
-   "p": "56.0",
-   "a": ""
-  },
-  {
-   "t": 1795445100000,
-   "cur": "USD",
-   "n": "Flash Services PMI",
-   "im": 2,
-   "f": "55.6",
-   "p": "57.9",
-   "a": ""
-  },
-  {
-   "t": 1795467600000,
-   "cur": "USD",
-   "n": "FOMC Member Williams Speaks",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795480200000,
-   "cur": "JPY",
-   "n": "Flash Manufacturing PMI",
-   "im": 1,
-   "f": "53.5",
-   "p": "53.3",
-   "a": ""
-  },
-  {
-   "t": 1795510800000,
-   "cur": "EUR",
-   "n": "German ifo Business Climate",
-   "im": 1,
-   "f": "90.5",
-   "p": "90.2",
-   "a": ""
-  },
-  {
-   "t": 1795518000000,
-   "cur": "GBP",
-   "n": "CBI Realized Sales",
-   "im": 1,
-   "f": "-27",
-   "p": "-10",
-   "a": ""
-  },
-  {
-   "t": 1795523400000,
-   "cur": "GBP",
-   "n": "MPC Member Greene Speaks",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795526100000,
-   "cur": "USD",
-   "n": "ADP Weekly Employment Change",
-   "im": 1,
-   "f": "",
-   "p": "23.8K",
-   "a": ""
-  },
-  {
-   "t": 1795528260000,
-   "cur": "CNY",
-   "n": "CB Leading Index m/m",
-   "im": 1,
-   "f": "",
-   "p": "-0.1%",
-   "a": ""
-  },
-  {
-   "t": 1795528800000,
-   "cur": "EUR",
-   "n": "Belgian NBB Business Climate",
-   "im": 1,
-   "f": "-9.4",
-   "p": "-9.8",
-   "a": ""
-  },
-  {
-   "t": 1795528800000,
-   "cur": "USD",
-   "n": "HPI m/m",
-   "im": 1,
-   "f": "0.2%",
-   "p": "0.3%",
-   "a": ""
-  },
-  {
-   "t": 1795528800000,
-   "cur": "USD",
-   "n": "S&P/CS Composite-20 HPI y/y",
-   "im": 1,
-   "f": "2.7%",
-   "p": "2.7%",
-   "a": ""
-  },
-  {
-   "t": 1795532400000,
-   "cur": "USD",
-   "n": "CB Consumer Confidence",
-   "im": 2,
-   "f": "92.4",
-   "p": "91.7",
-   "a": ""
-  },
-  {
-   "t": 1795532400000,
-   "cur": "USD",
-   "n": "Richmond Manufacturing Index",
-   "im": 1,
-   "f": "-2",
-   "p": "-2",
-   "a": ""
-  },
-  {
-   "t": 1795541100000,
-   "cur": "CAD",
-   "n": "BOC Gov Macklem Speaks",
-   "im": 2,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795555800000,
-   "cur": "USD",
-   "n": "API Weekly Statistical Bulletin",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795564200000,
-   "cur": "JPY",
-   "n": "SPPI y/y",
-   "im": 1,
-   "f": "3.6%",
-   "p": "3.7%",
-   "a": ""
-  },
-  {
-   "t": 1795566600000,
-   "cur": "AUD",
-   "n": "CPI m/m",
-   "im": 3,
-   "f": "0.4%",
-   "p": "0.8%",
-   "a": ""
-  },
-  {
-   "t": 1795566600000,
-   "cur": "AUD",
-   "n": "CPI y/y",
-   "im": 3,
-   "f": "4.7%",
-   "p": "4.3%",
-   "a": ""
-  },
-  {
-   "t": 1795566600000,
-   "cur": "AUD",
-   "n": "Trimmed Mean CPI m/m",
-   "im": 3,
-   "f": "0.3%",
-   "p": "0.3%",
-   "a": ""
-  },
-  {
-   "t": 1795566600000,
-   "cur": "AUD",
-   "n": "Construction Work Done q/q",
-   "im": 1,
-   "f": "0.8%",
-   "p": "-2.1%",
-   "a": ""
-  },
-  {
-   "t": 1795582800000,
-   "cur": "JPY",
-   "n": "BOJ Core CPI y/y",
-   "im": 1,
-   "f": "2.5%",
-   "p": "2.4%",
-   "a": ""
-  },
-  {
-   "t": 1795590000000,
-   "cur": "EUR",
-   "n": "German Final GDP q/q",
-   "im": 1,
-   "f": "0.2%",
-   "p": "0.2%",
-   "a": ""
-  },
-  {
-   "t": 1795597200000,
-   "cur": "CHF",
-   "n": "UBS Economic Expectations",
-   "im": 1,
-   "f": "",
-   "p": "-15.3",
-   "a": ""
-  },
-  {
-   "t": 1795602720000,
-   "cur": "EUR",
-   "n": "German 10-y Bond Auction",
-   "im": 1,
-   "f": "",
-   "p": "3.37|1.1",
-   "a": ""
-  },
-  {
-   "t": 1795609500000,
-   "cur": "USD",
-   "n": "FOMC Member Bowman Speaks",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Core PCE Price Index m/m",
-   "im": 3,
-   "f": "0.3%",
-   "p": "0.3%",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Prelim GDP q/q",
-   "im": 3,
-   "f": "3.5%",
-   "p": "3.4%",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Prelim GDP Price Index q/q",
-   "im": 2,
-   "f": "2.3%",
-   "p": "2.3%",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Core Durable Goods Orders m/m",
-   "im": 1,
-   "f": "0.5%",
-   "p": "0.5%",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Durable Goods Orders m/m",
-   "im": 1,
-   "f": "0.7%",
-   "p": "1.8%",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Personal Income m/m",
-   "im": 1,
-   "f": "0.4%",
-   "p": "0.2%",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Personal Spending m/m",
-   "im": 1,
-   "f": "0.4%",
-   "p": "0.5%",
-   "a": ""
-  },
-  {
-   "t": 1795613400000,
-   "cur": "USD",
-   "n": "Unemployment Claims",
-   "im": 1,
-   "f": "201K",
-   "p": "203K",
-   "a": ""
-  },
-  {
-   "t": 1795616100000,
-   "cur": "GBP",
-   "n": "Monetary Policy Report Hearings",
-   "im": 2,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795618800000,
-   "cur": "USD",
-   "n": "New Home Sales",
-   "im": 1,
-   "f": "650K",
-   "p": "676K",
-   "a": ""
-  },
-  {
-   "t": 1795620600000,
-   "cur": "USD",
-   "n": "Crude Oil Inventories",
-   "im": 1,
-   "f": "2.0M",
-   "p": "3.4M",
-   "a": ""
-  },
-  {
-   "t": 1795626000000,
-   "cur": "USD",
-   "n": "Natural Gas Storage",
-   "im": 1,
-   "f": "-19B",
-   "p": "20B",
-   "a": ""
-  },
-  {
-   "t": 1795633200000,
-   "cur": "USD",
-   "n": "Beige Book",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795653000000,
-   "cur": "AUD",
-   "n": "Private Capital Expenditure q/q",
-   "im": 1,
-   "f": "4.5%",
-   "p": "-3.6%",
-   "a": ""
-  },
-  {
-   "t": 1795653000000,
-   "cur": "AUD",
-   "n": "RBA Bulletin",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795676400000,
-   "cur": "EUR",
-   "n": "German GfK Consumer Climate",
-   "im": 1,
-   "f": "-29.4",
-   "p": "-30.8",
-   "a": ""
-  },
-  {
-   "t": 1795683600000,
-   "cur": "EUR",
-   "n": "M3 Money Supply y/y",
-   "im": 1,
-   "f": "3.5%",
-   "p": "3.5%",
-   "a": ""
-  },
-  {
-   "t": 1795683600000,
-   "cur": "EUR",
-   "n": "Private Loans y/y",
-   "im": 1,
-   "f": "3.2%",
-   "p": "3.1%",
-   "a": ""
-  },
-  {
-   "t": 1795684500000,
-   "cur": "EUR",
-   "n": "Euro Summit",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795689000000,
-   "cur": "GBP",
-   "n": "BOE Financial Stability Report",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795689000000,
-   "cur": "GBP",
-   "n": "FPC Meeting Minutes",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795689000000,
-   "cur": "GBP",
-   "n": "FPC Statement",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795696200000,
-   "cur": "EUR",
-   "n": "ECB Monetary Policy Meeting Accounts",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795698000000,
-   "cur": "USD",
-   "n": "Bank Holiday",
-   "im": 0,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1795735800000,
-   "cur": "JPY",
-   "n": "Tokyo Core CPI y/y",
-   "im": 2,
-   "f": "3.0%",
-   "p": "2.6%",
-   "a": ""
-  },
-  {
-   "t": 1795765500000,
-   "cur": "EUR",
-   "n": "French Consumer Spending m/m",
-   "im": 1,
-   "f": "0.1%",
-   "p": "-0.5%",
-   "a": ""
-  },
-  {
-   "t": 1795765500000,
-   "cur": "EUR",
-   "n": "French Final Private Payrolls q/q",
-   "im": 1,
-   "f": "-0.1%",
-   "p": "-0.1%",
-   "a": ""
-  },
-  {
-   "t": 1795765500000,
-   "cur": "EUR",
-   "n": "French Prelim CPI m/m",
-   "im": 1,
-   "f": "-0.2%",
-   "p": "0.4%",
-   "a": ""
-  },
-  {
-   "t": 1795765500000,
-   "cur": "EUR",
-   "n": "French Prelim GDP q/q",
-   "im": 1,
-   "f": "-0.1%",
-   "p": "-0.1%",
-   "a": ""
-  },
-  {
-   "t": 1795766400000,
-   "cur": "EUR",
-   "n": "Spanish Flash CPI y/y",
-   "im": 1,
-   "f": "4.7%",
-   "p": "4.9%",
-   "a": ""
-  },
   {
    "t": 1795769700000,
    "cur": "EUR",
@@ -702,6 +63,960 @@
    "im": 1,
    "f": "0.5%",
    "p": "0.6%",
+   "a": ""
+  },
+  {
+   "t": 1795947300000,
+   "cur": "ALL",
+   "n": "OPEC-JMMC Meetings",
+   "im": 2,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1795950900000,
+   "cur": "ALL",
+   "n": "OPEC Meetings",
+   "im": 2,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1795996200000,
+   "cur": "JPY",
+   "n": "Prelim Industrial Production m/m",
+   "im": 1,
+   "f": "2.0%",
+   "p": "2.2%",
+   "a": ""
+  },
+  {
+   "t": 1795996200000,
+   "cur": "JPY",
+   "n": "Retail Sales y/y",
+   "im": 1,
+   "f": "2.7%",
+   "p": "2.3%",
+   "a": ""
+  },
+  {
+   "t": 1795996800000,
+   "cur": "AUD",
+   "n": "MI Inflation Gauge m/m",
+   "im": 1,
+   "f": "",
+   "p": "0.5%",
+   "a": ""
+  },
+  {
+   "t": 1795996800000,
+   "cur": "NZD",
+   "n": "ANZ Business Confidence",
+   "im": 1,
+   "f": "",
+   "p": "52.5",
+   "a": ""
+  },
+  {
+   "t": 1795998600000,
+   "cur": "AUD",
+   "n": "Company Operating Profits q/q",
+   "im": 1,
+   "f": "1.4%",
+   "p": "1.8%",
+   "a": ""
+  },
+  {
+   "t": 1795998600000,
+   "cur": "AUD",
+   "n": "Household Spending m/m",
+   "im": 1,
+   "f": "0.3%",
+   "p": "0.6%",
+   "a": ""
+  },
+  {
+   "t": 1795998600000,
+   "cur": "AUD",
+   "n": "Private Sector Credit m/m",
+   "im": 1,
+   "f": "0.5%",
+   "p": "0.6%",
+   "a": ""
+  },
+  {
+   "t": 1796000700000,
+   "cur": "JPY",
+   "n": "BOJ Gov Ueda Speaks",
+   "im": 3,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796002200000,
+   "cur": "CNY",
+   "n": "Manufacturing PMI",
+   "im": 1,
+   "f": "49.4",
+   "p": "49.3",
+   "a": ""
+  },
+  {
+   "t": 1796002200000,
+   "cur": "CNY",
+   "n": "Non-Manufacturing PMI",
+   "im": 1,
+   "f": "49.6",
+   "p": "49.7",
+   "a": ""
+  },
+  {
+   "t": 1796014800000,
+   "cur": "JPY",
+   "n": "Housing Starts y/y",
+   "im": 1,
+   "f": "-6.8%",
+   "p": "-2.7%",
+   "a": ""
+  },
+  {
+   "t": 1796022000000,
+   "cur": "EUR",
+   "n": "German Import Prices m/m",
+   "im": 1,
+   "f": "1.3%",
+   "p": "2.1%",
+   "a": ""
+  },
+  {
+   "t": 1796022000000,
+   "cur": "EUR",
+   "n": "German Retail Sales m/m",
+   "im": 1,
+   "f": "1.5%",
+   "p": "-2.0%",
+   "a": ""
+  },
+  {
+   "t": 1796023740000,
+   "cur": "EUR",
+   "n": "German Prelim CPI m/m",
+   "im": 2,
+   "f": "-0.3%",
+   "p": "-0.2%",
+   "a": ""
+  },
+  {
+   "t": 1796025600000,
+   "cur": "CHF",
+   "n": "GDP q/q",
+   "im": 1,
+   "f": "0.2%",
+   "p": "1.9%",
+   "a": ""
+  },
+  {
+   "t": 1796025600000,
+   "cur": "CHF",
+   "n": "KOF Economic Barometer",
+   "im": 1,
+   "f": "107.9",
+   "p": "107.6",
+   "a": ""
+  },
+  {
+   "t": 1796031000000,
+   "cur": "GBP",
+   "n": "M4 Money Supply m/m",
+   "im": 1,
+   "f": "0.2%",
+   "p": "0.1%",
+   "a": ""
+  },
+  {
+   "t": 1796031000000,
+   "cur": "GBP",
+   "n": "Mortgage Approvals",
+   "im": 1,
+   "f": "53K",
+   "p": "53K",
+   "a": ""
+  },
+  {
+   "t": 1796031000000,
+   "cur": "GBP",
+   "n": "Net Lending to Individuals m/m",
+   "im": 1,
+   "f": "5.6B",
+   "p": "5.8B",
+   "a": ""
+  },
+  {
+   "t": 1796032800000,
+   "cur": "EUR",
+   "n": "Italian Prelim CPI m/m",
+   "im": 1,
+   "f": "-0.2%",
+   "p": "0.9%",
+   "a": ""
+  },
+  {
+   "t": 1796045400000,
+   "cur": "CAD",
+   "n": "GDP m/m",
+   "im": 3,
+   "f": "-0.1%",
+   "p": "0.0%",
+   "a": ""
+  },
+  {
+   "t": 1796049000000,
+   "cur": "EUR",
+   "n": "ECB President Lagarde Speaks",
+   "im": 2,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796049900000,
+   "cur": "USD",
+   "n": "Chicago PMI",
+   "im": 1,
+   "f": "54.2",
+   "p": "55.3",
+   "a": ""
+  },
+  {
+   "t": 1796056200000,
+   "cur": "EUR",
+   "n": "ECB President Lagarde Speaks",
+   "im": 2,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796081400000,
+   "cur": "JPY",
+   "n": "Unemployment Rate",
+   "im": 1,
+   "f": "2.4%",
+   "p": "2.4%",
+   "a": ""
+  },
+  {
+   "t": 1796082600000,
+   "cur": "JPY",
+   "n": "Capital Spending q/y",
+   "im": 1,
+   "f": "4.3%",
+   "p": "1.6%",
+   "a": ""
+  },
+  {
+   "t": 1796083260000,
+   "cur": "GBP",
+   "n": "BRC Shop Price Index y/y",
+   "im": 1,
+   "f": "2.4%",
+   "p": "2.1%",
+   "a": ""
+  },
+  {
+   "t": 1796085000000,
+   "cur": "AUD",
+   "n": "Building Approvals m/m",
+   "im": 1,
+   "f": "-3.7%",
+   "p": "5.1%",
+   "a": ""
+  },
+  {
+   "t": 1796085000000,
+   "cur": "AUD",
+   "n": "Current Account",
+   "im": 1,
+   "f": "-25.2B",
+   "p": "-27.2B",
+   "a": ""
+  },
+  {
+   "t": 1796085000000,
+   "cur": "JPY",
+   "n": "Final Manufacturing PMI",
+   "im": 1,
+   "f": "53.7",
+   "p": "53.7",
+   "a": ""
+  },
+  {
+   "t": 1796089500000,
+   "cur": "CNY",
+   "n": "RatingDog Manufacturing PMI",
+   "im": 1,
+   "f": "51.5",
+   "p": "52.0",
+   "a": ""
+  },
+  {
+   "t": 1796103000000,
+   "cur": "AUD",
+   "n": "Commodity Prices y/y",
+   "im": 1,
+   "f": "",
+   "p": "12.5%",
+   "a": ""
+  },
+  {
+   "t": 1796108400000,
+   "cur": "GBP",
+   "n": "Nationwide HPI m/m",
+   "im": 1,
+   "f": "-0.2%",
+   "p": "0.0%",
+   "a": ""
+  },
+  {
+   "t": 1796110200000,
+   "cur": "CHF",
+   "n": "Retail Sales y/y",
+   "im": 1,
+   "f": "1.3%",
+   "p": "1.6%",
+   "a": ""
+  },
+  {
+   "t": 1796112900000,
+   "cur": "AUD",
+   "n": "RBA Gov Bullock Speaks",
+   "im": 3,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796112900000,
+   "cur": "EUR",
+   "n": "Spanish Manufacturing PMI",
+   "im": 1,
+   "f": "52.5",
+   "p": "52.2",
+   "a": ""
+  },
+  {
+   "t": 1796113800000,
+   "cur": "CHF",
+   "n": "Manufacturing PMI",
+   "im": 1,
+   "f": "56.4",
+   "p": "56.7",
+   "a": ""
+  },
+  {
+   "t": 1796114700000,
+   "cur": "EUR",
+   "n": "Italian Manufacturing PMI",
+   "im": 1,
+   "f": "49.9",
+   "p": "49.4",
+   "a": ""
+  },
+  {
+   "t": 1796115000000,
+   "cur": "EUR",
+   "n": "French Final Manufacturing PMI",
+   "im": 1,
+   "f": "48.0",
+   "p": "47.9",
+   "a": ""
+  },
+  {
+   "t": 1796115300000,
+   "cur": "EUR",
+   "n": "German Final Manufacturing PMI",
+   "im": 1,
+   "f": "55.0",
+   "p": "55.0",
+   "a": ""
+  },
+  {
+   "t": 1796115300000,
+   "cur": "GBP",
+   "n": "MPC Member Pill Speaks",
+   "im": 1,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796115600000,
+   "cur": "EUR",
+   "n": "Final Manufacturing PMI",
+   "im": 1,
+   "f": "52.9",
+   "p": "52.9",
+   "a": ""
+  },
+  {
+   "t": 1796117400000,
+   "cur": "GBP",
+   "n": "Final Manufacturing PMI",
+   "im": 1,
+   "f": "52.7",
+   "p": "52.7",
+   "a": ""
+  },
+  {
+   "t": 1796119200000,
+   "cur": "EUR",
+   "n": "Core CPI Flash Estimate y/y",
+   "im": 2,
+   "f": "2.6%",
+   "p": "2.5%",
+   "a": ""
+  },
+  {
+   "t": 1796119200000,
+   "cur": "EUR",
+   "n": "CPI Flash Estimate y/y",
+   "im": 2,
+   "f": "3.8%",
+   "p": "4.0%",
+   "a": ""
+  },
+  {
+   "t": 1796129400000,
+   "cur": "GBP",
+   "n": "MPC Member Breeden Speaks",
+   "im": 1,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796135400000,
+   "cur": "CAD",
+   "n": "Manufacturing PMI",
+   "im": 1,
+   "f": "",
+   "p": "49.6",
+   "a": ""
+  },
+  {
+   "t": 1796136300000,
+   "cur": "USD",
+   "n": "Final Manufacturing PMI",
+   "im": 1,
+   "f": "54.5",
+   "p": "54.5",
+   "a": ""
+  },
+  {
+   "t": 1796137200000,
+   "cur": "USD",
+   "n": "ISM Manufacturing PMI",
+   "im": 2,
+   "f": "55.2",
+   "p": "55.5",
+   "a": ""
+  },
+  {
+   "t": 1796137200000,
+   "cur": "USD",
+   "n": "JOLTS Job Openings",
+   "im": 2,
+   "f": "7.49M",
+   "p": "7.52M",
+   "a": ""
+  },
+  {
+   "t": 1796137200000,
+   "cur": "USD",
+   "n": "Construction Spending m/m",
+   "im": 1,
+   "f": "0.8%",
+   "p": "-1.9%",
+   "a": ""
+  },
+  {
+   "t": 1796137200000,
+   "cur": "USD",
+   "n": "FOMC Member Bowman Speaks",
+   "im": 1,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796137200000,
+   "cur": "USD",
+   "n": "ISM Manufacturing Prices",
+   "im": 1,
+   "f": "71.1",
+   "p": "75.2",
+   "a": ""
+  },
+  {
+   "t": 1796137800000,
+   "cur": "USD",
+   "n": "RCM/TIPP Economic Optimism",
+   "im": 1,
+   "f": "49.3",
+   "p": "48.5",
+   "a": ""
+  },
+  {
+   "t": 1796138100000,
+   "cur": "USD",
+   "n": "Omdia Total Vehicle Sales",
+   "im": 1,
+   "f": "15.7M",
+   "p": "15.5M",
+   "a": ""
+  },
+  {
+   "t": 1796140200000,
+   "cur": "NZD",
+   "n": "GDT Price Index",
+   "im": 1,
+   "f": "",
+   "p": "0.0%",
+   "a": ""
+  },
+  {
+   "t": 1796160600000,
+   "cur": "USD",
+   "n": "API Weekly Statistical Bulletin",
+   "im": 1,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796161500000,
+   "cur": "NZD",
+   "n": "Building Consents m/m",
+   "im": 1,
+   "f": "",
+   "p": "-7.9%",
+   "a": ""
+  },
+  {
+   "t": 1796161500000,
+   "cur": "NZD",
+   "n": "Overseas Trade Index q/q",
+   "im": 1,
+   "f": "3.5%",
+   "p": "-9.0%",
+   "a": ""
+  },
+  {
+   "t": 1796169000000,
+   "cur": "JPY",
+   "n": "Monetary Base y/y",
+   "im": 1,
+   "f": "-11.2%",
+   "p": "-13.6%",
+   "a": ""
+  },
+  {
+   "t": 1796171400000,
+   "cur": "AUD",
+   "n": "GDP q/q",
+   "im": 3,
+   "f": "0.5%",
+   "p": "0.4%",
+   "a": ""
+  },
+  {
+   "t": 1796187600000,
+   "cur": "JPY",
+   "n": "Consumer Confidence",
+   "im": 1,
+   "f": "34.7",
+   "p": "35.0",
+   "a": ""
+  },
+  {
+   "t": 1796196600000,
+   "cur": "CHF",
+   "n": "CPI m/m",
+   "im": 3,
+   "f": "-0.3%",
+   "p": "0.2%",
+   "a": ""
+  },
+  {
+   "t": 1796197500000,
+   "cur": "EUR",
+   "n": "French Gov Budget Balance",
+   "im": 1,
+   "f": "",
+   "p": "-159.2B",
+   "a": ""
+  },
+  {
+   "t": 1796198400000,
+   "cur": "EUR",
+   "n": "Spanish Unemployment Change",
+   "im": 1,
+   "f": "-4.8K",
+   "p": "43.1K",
+   "a": ""
+  },
+  {
+   "t": 1796200800000,
+   "cur": "EUR",
+   "n": "ECB President Lagarde Speaks",
+   "im": 2,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796202000000,
+   "cur": "EUR",
+   "n": "Italian Monthly Unemployment Rate",
+   "im": 1,
+   "f": "6.3%",
+   "p": "6.3%",
+   "a": ""
+  },
+  {
+   "t": 1796205600000,
+   "cur": "EUR",
+   "n": "Unemployment Rate",
+   "im": 1,
+   "f": "6.5%",
+   "p": "6.5%",
+   "a": ""
+  },
+  {
+   "t": 1796205900000,
+   "cur": "GBP",
+   "n": "MPC Member Mann Speaks",
+   "im": 1,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796217300000,
+   "cur": "USD",
+   "n": "ADP Non-Farm Employment Change",
+   "im": 1,
+   "f": "80K",
+   "p": "86K",
+   "a": ""
+  },
+  {
+   "t": 1796225400000,
+   "cur": "USD",
+   "n": "Crude Oil Inventories",
+   "im": 1,
+   "f": "",
+   "p": "1.1M",
+   "a": ""
+  },
+  {
+   "t": 1796256000000,
+   "cur": "NZD",
+   "n": "ANZ Commodity Prices m/m",
+   "im": 1,
+   "f": "",
+   "p": "0.6%",
+   "a": ""
+  },
+  {
+   "t": 1796257800000,
+   "cur": "AUD",
+   "n": "Goods Trade Balance",
+   "im": 1,
+   "f": "1.52B",
+   "p": "2.83B",
+   "a": ""
+  },
+  {
+   "t": 1796262300000,
+   "cur": "CNY",
+   "n": "RatingDog Services PMI",
+   "im": 1,
+   "f": "50.5",
+   "p": "50.8",
+   "a": ""
+  },
+  {
+   "t": 1796268900000,
+   "cur": "JPY",
+   "n": "10-y Bond Auction",
+   "im": 1,
+   "f": "",
+   "p": "2.77|3.2",
+   "a": ""
+  },
+  {
+   "t": 1796285700000,
+   "cur": "EUR",
+   "n": "Spanish Services PMI",
+   "im": 1,
+   "f": "56.0",
+   "p": "57.2",
+   "a": ""
+  },
+  {
+   "t": 1796287500000,
+   "cur": "EUR",
+   "n": "Italian Services PMI",
+   "im": 1,
+   "f": "51.6",
+   "p": "52.0",
+   "a": ""
+  },
+  {
+   "t": 1796287800000,
+   "cur": "EUR",
+   "n": "French Final Services PMI",
+   "im": 1,
+   "f": "46.6",
+   "p": "46.6",
+   "a": ""
+  },
+  {
+   "t": 1796288100000,
+   "cur": "EUR",
+   "n": "German Final Services PMI",
+   "im": 1,
+   "f": "54.0",
+   "p": "54.0",
+   "a": ""
+  },
+  {
+   "t": 1796288400000,
+   "cur": "EUR",
+   "n": "ECB President Lagarde Speaks",
+   "im": 2,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796288400000,
+   "cur": "EUR",
+   "n": "Final Services PMI",
+   "im": 1,
+   "f": "51.2",
+   "p": "51.2",
+   "a": ""
+  },
+  {
+   "t": 1796290200000,
+   "cur": "GBP",
+   "n": "Final Services PMI",
+   "im": 1,
+   "f": "52.0",
+   "p": "52.0",
+   "a": ""
+  },
+  {
+   "t": 1796292000000,
+   "cur": "EUR",
+   "n": "PPI m/m",
+   "im": 1,
+   "f": "1.4%",
+   "p": "2.5%",
+   "a": ""
+  },
+  {
+   "t": 1796293080000,
+   "cur": "EUR",
+   "n": "French 10-y Bond Auction",
+   "im": 1,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1796293800000,
+   "cur": "USD",
+   "n": "Challenger Job Cuts y/y",
+   "im": 1,
+   "f": "",
+   "p": "-71.3%",
+   "a": ""
+  },
+  {
+   "t": 1796304600000,
+   "cur": "CAD",
+   "n": "Labor Productivity q/q",
+   "im": 1,
+   "f": "1.1%",
+   "p": "1.0%",
+   "a": ""
+  },
+  {
+   "t": 1796304600000,
+   "cur": "USD",
+   "n": "Unemployment Claims",
+   "im": 1,
+   "f": "188K",
+   "p": "189K",
+   "a": ""
+  },
+  {
+   "t": 1796309100000,
+   "cur": "USD",
+   "n": "Final Services PMI",
+   "im": 1,
+   "f": "54.7",
+   "p": "54.7",
+   "a": ""
+  },
+  {
+   "t": 1796310000000,
+   "cur": "USD",
+   "n": "ISM Services PMI",
+   "im": 2,
+   "f": "54.6",
+   "p": "54.5",
+   "a": ""
+  },
+  {
+   "t": 1796310000000,
+   "cur": "USD",
+   "n": "Factory Orders m/m",
+   "im": 1,
+   "f": "0.4%",
+   "p": "1.8%",
+   "a": ""
+  },
+  {
+   "t": 1796311800000,
+   "cur": "USD",
+   "n": "Natural Gas Storage",
+   "im": 1,
+   "f": "",
+   "p": "-24B",
+   "a": ""
+  },
+  {
+   "t": 1796370300000,
+   "cur": "EUR",
+   "n": "French Industrial Production m/m",
+   "im": 1,
+   "f": "0.3%",
+   "p": "-0.5%",
+   "a": ""
+  },
+  {
+   "t": 1796376600000,
+   "cur": "GBP",
+   "n": "Construction PMI",
+   "im": 1,
+   "f": "44.3",
+   "p": "43.6",
+   "a": ""
+  },
+  {
+   "t": 1796378400000,
+   "cur": "EUR",
+   "n": "Italian Retail Sales m/m",
+   "im": 1,
+   "f": "0.1%",
+   "p": "0.1%",
+   "a": ""
+  },
+  {
+   "t": 1796378400000,
+   "cur": "EUR",
+   "n": "Retail Sales m/m",
+   "im": 1,
+   "f": "0.4%",
+   "p": "-0.7%",
+   "a": ""
+  },
+  {
+   "t": 1796391000000,
+   "cur": "CAD",
+   "n": "Employment Change",
+   "im": 3,
+   "f": "20.3K",
+   "p": "-4.7K",
+   "a": ""
+  },
+  {
+   "t": 1796391000000,
+   "cur": "CAD",
+   "n": "Unemployment Rate",
+   "im": 3,
+   "f": "6.7%",
+   "p": "6.7%",
+   "a": ""
+  },
+  {
+   "t": 1796391000000,
+   "cur": "USD",
+   "n": "Average Hourly Earnings m/m",
+   "im": 3,
+   "f": "0.3%",
+   "p": "0.4%",
+   "a": ""
+  },
+  {
+   "t": 1796391000000,
+   "cur": "USD",
+   "n": "Non-Farm Employment Change",
+   "im": 3,
+   "f": "92K",
+   "p": "165K",
+   "a": ""
+  },
+  {
+   "t": 1796391000000,
+   "cur": "USD",
+   "n": "Unemployment Rate",
+   "im": 3,
+   "f": "4.1%",
+   "p": "4.1%",
+   "a": ""
+  },
+  {
+   "t": 1796396400000,
+   "cur": "CAD",
+   "n": "Ivey PMI",
+   "im": 1,
+   "f": "57.5",
+   "p": "58.3",
+   "a": ""
+  },
+  {
+   "t": 1796396400000,
+   "cur": "USD",
+   "n": "Prelim UoM Consumer Sentiment",
+   "im": 2,
+   "f": "53.1",
+   "p": "51.0",
+   "a": ""
+  },
+  {
+   "t": 1796396400000,
+   "cur": "USD",
+   "n": "Prelim UoM Inflation Expectations",
+   "im": 2,
+   "f": "",
+   "p": "4.3%",
+   "a": ""
+  },
+  {
+   "t": 1796398200000,
+   "cur": "EUR",
+   "n": "German Buba President Nagel Speaks",
+   "im": 1,
+   "f": "",
+   "p": "",
    "a": ""
   }
  ]

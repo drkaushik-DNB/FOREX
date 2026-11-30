@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796025543196,
+ "fetchedAt": 1796073395783,
  "source": "ForexFactory",
  "events": [
   {
@@ -15,6 +15,15 @@
    "t": 1795950900000,
    "cur": "ALL",
    "n": "OPEC Meetings",
+   "im": 2,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1795950900000,
+   "cur": "EUR",
+   "n": "Spanish Parliamentary Election",
    "im": 2,
    "f": "",
    "p": "",
@@ -192,6 +201,15 @@
    "a": ""
   },
   {
+   "t": 1796031120000,
+   "cur": "GBP",
+   "n": "Net Lending to Individuals m/m",
+   "im": 1,
+   "f": "5.6B",
+   "p": "5.8B",
+   "a": ""
+  },
+  {
    "t": 1796032800000,
    "cur": "EUR",
    "n": "Italian Prelim CPI m/m",
@@ -250,7 +268,7 @@
    "cur": "JPY",
    "n": "Capital Spending q/y",
    "im": 1,
-   "f": "4.3%",
+   "f": "4.2%",
    "p": "1.6%",
    "a": ""
   },
@@ -259,7 +277,7 @@
    "cur": "GBP",
    "n": "BRC Shop Price Index y/y",
    "im": 1,
-   "f": "2.4%",
+   "f": "2.3%",
    "p": "2.1%",
    "a": ""
   },
@@ -268,7 +286,7 @@
    "cur": "AUD",
    "n": "Building Approvals m/m",
    "im": 1,
-   "f": "-3.7%",
+   "f": "-3.8%",
    "p": "5.1%",
    "a": ""
   },
@@ -277,7 +295,7 @@
    "cur": "AUD",
    "n": "Current Account",
    "im": 1,
-   "f": "-25.2B",
+   "f": "-25.5B",
    "p": "-27.2B",
    "a": ""
   },
@@ -295,7 +313,7 @@
    "cur": "CNY",
    "n": "RatingDog Manufacturing PMI",
    "im": 1,
-   "f": "51.5",
+   "f": "51.4",
    "p": "52.0",
    "a": ""
   },
@@ -322,7 +340,7 @@
    "cur": "CHF",
    "n": "Retail Sales y/y",
    "im": 1,
-   "f": "1.3%",
+   "f": "1.8%",
    "p": "1.6%",
    "a": ""
   },
@@ -349,7 +367,7 @@
    "cur": "CHF",
    "n": "Manufacturing PMI",
    "im": 1,
-   "f": "56.4",
+   "f": "56.2",
    "p": "56.7",
    "a": ""
   },
@@ -358,7 +376,7 @@
    "cur": "EUR",
    "n": "Italian Manufacturing PMI",
    "im": 1,
-   "f": "49.9",
+   "f": "50.0",
    "p": "49.4",
    "a": ""
   },
@@ -367,7 +385,7 @@
    "cur": "EUR",
    "n": "French Final Manufacturing PMI",
    "im": 1,
-   "f": "48.0",
+   "f": "47.9",
    "p": "47.9",
    "a": ""
   },
@@ -457,7 +475,7 @@
    "cur": "USD",
    "n": "ISM Manufacturing PMI",
    "im": 2,
-   "f": "55.2",
+   "f": "55.0",
    "p": "55.5",
    "a": ""
   },
@@ -466,7 +484,7 @@
    "cur": "USD",
    "n": "JOLTS Job Openings",
    "im": 2,
-   "f": "7.49M",
+   "f": "7.44M",
    "p": "7.52M",
    "a": ""
   },
@@ -475,7 +493,7 @@
    "cur": "USD",
    "n": "Construction Spending m/m",
    "im": 1,
-   "f": "0.8%",
+   "f": "0.7%",
    "p": "-1.9%",
    "a": ""
   },
@@ -493,7 +511,7 @@
    "cur": "USD",
    "n": "ISM Manufacturing Prices",
    "im": 1,
-   "f": "71.1",
+   "f": "71.4",
    "p": "75.2",
    "a": ""
   },
@@ -511,7 +529,7 @@
    "cur": "USD",
    "n": "Omdia Total Vehicle Sales",
    "im": 1,
-   "f": "15.7M",
+   "f": "15.8M",
    "p": "15.5M",
    "a": ""
   },
@@ -547,7 +565,7 @@
    "cur": "NZD",
    "n": "Overseas Trade Index q/q",
    "im": 1,
-   "f": "3.5%",
+   "f": "3.1%",
    "p": "-9.0%",
    "a": ""
   },
@@ -574,7 +592,7 @@
    "cur": "JPY",
    "n": "Consumer Confidence",
    "im": 1,
-   "f": "34.7",
+   "f": "34.6",
    "p": "35.0",
    "a": ""
   },
@@ -583,7 +601,7 @@
    "cur": "CHF",
    "n": "CPI m/m",
    "im": 3,
-   "f": "-0.3%",
+   "f": "-0.2%",
    "p": "0.2%",
    "a": ""
   },
@@ -601,7 +619,7 @@
    "cur": "EUR",
    "n": "Spanish Unemployment Change",
    "im": 1,
-   "f": "-4.8K",
+   "f": "14.2K",
    "p": "43.1K",
    "a": ""
   },
@@ -673,7 +691,7 @@
    "cur": "AUD",
    "n": "Goods Trade Balance",
    "im": 1,
-   "f": "1.52B",
+   "f": "1.55B",
    "p": "2.83B",
    "a": ""
   },
@@ -682,7 +700,7 @@
    "cur": "CNY",
    "n": "RatingDog Services PMI",
    "im": 1,
-   "f": "50.5",
+   "f": "50.7",
    "p": "50.8",
    "a": ""
   },
@@ -700,7 +718,7 @@
    "cur": "EUR",
    "n": "Spanish Services PMI",
    "im": 1,
-   "f": "56.0",
+   "f": "56.1",
    "p": "57.2",
    "a": ""
   },
@@ -709,7 +727,7 @@
    "cur": "EUR",
    "n": "Italian Services PMI",
    "im": 1,
-   "f": "51.6",
+   "f": "51.8",
    "p": "52.0",
    "a": ""
   },
@@ -763,7 +781,7 @@
    "cur": "EUR",
    "n": "PPI m/m",
    "im": 1,
-   "f": "1.4%",
+   "f": "1.5%",
    "p": "2.5%",
    "a": ""
   },
@@ -790,7 +808,7 @@
    "cur": "CAD",
    "n": "Labor Productivity q/q",
    "im": 1,
-   "f": "1.1%",
+   "f": "-0.3%",
    "p": "1.0%",
    "a": ""
   },
@@ -799,7 +817,7 @@
    "cur": "USD",
    "n": "Unemployment Claims",
    "im": 1,
-   "f": "188K",
+   "f": "190K",
    "p": "189K",
    "a": ""
   },
@@ -808,7 +826,7 @@
    "cur": "USD",
    "n": "Final Services PMI",
    "im": 1,
-   "f": "54.7",
+   "f": "54.8",
    "p": "54.7",
    "a": ""
   },
@@ -844,7 +862,7 @@
    "cur": "EUR",
    "n": "French Industrial Production m/m",
    "im": 1,
-   "f": "0.3%",
+   "f": "0.2%",
    "p": "-0.5%",
    "a": ""
   },
@@ -853,7 +871,7 @@
    "cur": "GBP",
    "n": "Construction PMI",
    "im": 1,
-   "f": "44.3",
+   "f": "44.2",
    "p": "43.6",
    "a": ""
   },
@@ -871,7 +889,7 @@
    "cur": "EUR",
    "n": "Retail Sales m/m",
    "im": 1,
-   "f": "0.4%",
+   "f": "0.3%",
    "p": "-0.7%",
    "a": ""
   },
@@ -880,7 +898,7 @@
    "cur": "CAD",
    "n": "Employment Change",
    "im": 3,
-   "f": "20.3K",
+   "f": "19.2K",
    "p": "-4.7K",
    "a": ""
   },
@@ -907,7 +925,7 @@
    "cur": "USD",
    "n": "Non-Farm Employment Change",
    "im": 3,
-   "f": "92K",
+   "f": "94K",
    "p": "165K",
    "a": ""
   },
@@ -918,6 +936,15 @@
    "im": 3,
    "f": "4.1%",
    "p": "4.1%",
+   "a": ""
+  },
+  {
+   "t": 1796394600000,
+   "cur": "EUR",
+   "n": "German Buba President Nagel Speaks",
+   "im": 1,
+   "f": "",
+   "p": "",
    "a": ""
   },
   {
@@ -934,7 +961,7 @@
    "cur": "USD",
    "n": "Prelim UoM Consumer Sentiment",
    "im": 2,
-   "f": "53.1",
+   "f": "53.4",
    "p": "51.0",
    "a": ""
   },

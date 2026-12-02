@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796121928549,
+ "fetchedAt": 1796201494014,
  "source": "ForexFactory",
  "events": [
   {
@@ -453,6 +453,15 @@
    "a": ""
   },
   {
+   "t": 1796134380000,
+   "cur": "NZD",
+   "n": "GDT Price Index",
+   "im": 1,
+   "f": "",
+   "p": "0.0%",
+   "a": ""
+  },
+  {
    "t": 1796135400000,
    "cur": "CAD",
    "n": "Manufacturing PMI",
@@ -513,6 +522,15 @@
    "im": 1,
    "f": "71.4",
    "p": "75.2",
+   "a": ""
+  },
+  {
+   "t": 1796137320000,
+   "cur": "USD",
+   "n": "RCM/TIPP Economic Optimism",
+   "im": 1,
+   "f": "49.3",
+   "p": "48.5",
    "a": ""
   },
   {
@@ -673,7 +691,7 @@
    "cur": "USD",
    "n": "Crude Oil Inventories",
    "im": 1,
-   "f": "",
+   "f": "1.0M",
    "p": "1.1M",
    "a": ""
   },
@@ -817,7 +835,7 @@
    "cur": "USD",
    "n": "Unemployment Claims",
    "im": 1,
-   "f": "190K",
+   "f": "192K",
    "p": "189K",
    "a": ""
   },
@@ -826,7 +844,7 @@
    "cur": "USD",
    "n": "Final Services PMI",
    "im": 1,
-   "f": "54.8",
+   "f": "54.7",
    "p": "54.7",
    "a": ""
   },
@@ -853,7 +871,7 @@
    "cur": "USD",
    "n": "Natural Gas Storage",
    "im": 1,
-   "f": "",
+   "f": "-21B",
    "p": "-24B",
    "a": ""
   },
@@ -925,7 +943,7 @@
    "cur": "USD",
    "n": "Non-Farm Employment Change",
    "im": 3,
-   "f": "94K",
+   "f": "92K",
    "p": "165K",
    "a": ""
   },

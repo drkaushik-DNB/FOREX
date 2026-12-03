@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796201494014,
+ "fetchedAt": 1796297007645,
  "source": "ForexFactory",
  "events": [
   {
@@ -189,15 +189,6 @@
    "im": 1,
    "f": "53K",
    "p": "53K",
-   "a": ""
-  },
-  {
-   "t": 1796031000000,
-   "cur": "GBP",
-   "n": "Net Lending to Individuals m/m",
-   "im": 1,
-   "f": "5.6B",
-   "p": "5.8B",
    "a": ""
   },
   {
@@ -871,7 +862,7 @@
    "cur": "USD",
    "n": "Natural Gas Storage",
    "im": 1,
-   "f": "-21B",
+   "f": "-22B",
    "p": "-24B",
    "a": ""
   },

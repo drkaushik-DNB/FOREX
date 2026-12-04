@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796297007645,
+ "fetchedAt": 1796370563743,
  "source": "ForexFactory",
  "events": [
   {
@@ -525,30 +525,12 @@
    "a": ""
   },
   {
-   "t": 1796137800000,
-   "cur": "USD",
-   "n": "RCM/TIPP Economic Optimism",
-   "im": 1,
-   "f": "49.3",
-   "p": "48.5",
-   "a": ""
-  },
-  {
    "t": 1796138100000,
    "cur": "USD",
    "n": "Omdia Total Vehicle Sales",
    "im": 1,
    "f": "15.8M",
    "p": "15.5M",
-   "a": ""
-  },
-  {
-   "t": 1796140200000,
-   "cur": "NZD",
-   "n": "GDT Price Index",
-   "im": 1,
-   "f": "",
-   "p": "0.0%",
    "a": ""
   },
   {

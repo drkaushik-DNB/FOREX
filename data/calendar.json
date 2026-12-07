@@ -1,7 +1,25 @@
 {
- "fetchedAt": 1796598934817,
+ "fetchedAt": 1796629969619,
  "source": "ForexFactory",
  "events": [
+  {
+   "t": 1796603340000,
+   "cur": "AUD",
+   "n": "ANZ Job Advertisements m/m",
+   "im": 1,
+   "f": "",
+   "p": "2.2%",
+   "a": ""
+  },
+  {
+   "t": 1796603400000,
+   "cur": "AUD",
+   "n": "ANZ Job Advertisements m/m",
+   "im": 1,
+   "f": "",
+   "p": "4.1%",
+   "a": ""
+  },
   {
    "t": 1796603700000,
    "cur": "AUD",
@@ -40,6 +58,15 @@
   },
   {
    "t": 1796626800000,
+   "cur": "GBP",
+   "n": "Lloyds HPI m/m",
+   "im": 1,
+   "f": "0.2%",
+   "p": "-0.6%",
+   "a": ""
+  },
+  {
+   "t": 1796627040000,
    "cur": "GBP",
    "n": "Lloyds HPI m/m",
    "im": 1,

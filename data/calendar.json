@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796629969619,
+ "fetchedAt": 1796679944813,
  "source": "ForexFactory",
  "events": [
   {
@@ -160,7 +160,7 @@
    "cur": "USD",
    "n": "Consumer Credit m/m",
    "im": 1,
-   "f": "14.2B",
+   "f": "12.6B",
    "p": "27.8B",
    "a": ""
   },
@@ -187,7 +187,7 @@
    "cur": "JPY",
    "n": "Household Spending y/y",
    "im": 1,
-   "f": "-2.3%",
+   "f": "-2.1%",
    "p": "-6.8%",
    "a": ""
   },
@@ -205,7 +205,7 @@
    "cur": "JPY",
    "n": "Current Account",
    "im": 1,
-   "f": "2.31T",
+   "f": "2.32T",
    "p": "1.82T",
    "a": ""
   },
@@ -250,7 +250,7 @@
    "cur": "CNY",
    "n": "Trade Balance",
    "im": 1,
-   "f": "745B",
+   "f": "810B",
    "p": "713B",
    "a": ""
   },
@@ -259,7 +259,7 @@
    "cur": "CNY",
    "n": "USD-Denominated Trade Balance",
    "im": 1,
-   "f": "118.5B",
+   "f": "120.4B",
    "p": "105.3B",
    "a": ""
   },
@@ -304,7 +304,7 @@
    "cur": "JPY",
    "n": "Economy Watchers Sentiment",
    "im": 1,
-   "f": "45.8",
+   "f": "45.7",
    "p": "46.1",
    "a": ""
   },
@@ -331,7 +331,7 @@
    "cur": "EUR",
    "n": "French Trade Balance",
    "im": 1,
-   "f": "-6.9B",
+   "f": "-6.4B",
    "p": "-7.3B",
    "a": ""
   },
@@ -349,7 +349,7 @@
    "cur": "USD",
    "n": "NFIB Small Business Index",
    "im": 1,
-   "f": "98.3",
+   "f": "98.0",
    "p": "97.8",
    "a": ""
   },
@@ -385,7 +385,7 @@
    "cur": "USD",
    "n": "Revised Nonfarm Productivity q/q",
    "im": 1,
-   "f": "4.3%",
+   "f": "4.5%",
    "p": "3.6%",
    "a": ""
   },
@@ -403,7 +403,7 @@
    "cur": "USD",
    "n": "Trade Balance",
    "im": 1,
-   "f": "-119.4B",
+   "f": "-119.3B",
    "p": "-105.0B",
    "a": ""
   },
@@ -516,6 +516,15 @@
    "a": ""
   },
   {
+   "t": 1796810400000,
+   "cur": "GBP",
+   "n": "MPC Member Breeden Speaks",
+   "im": 1,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
    "t": 1796827500000,
    "cur": "CAD",
    "n": "BOC Rate Statement",
@@ -538,7 +547,7 @@
    "cur": "USD",
    "n": "Existing Home Sales",
    "im": 1,
-   "f": "3.67B",
+   "f": "3.65B",
    "p": "3.75M",
    "a": ""
   },
@@ -547,7 +556,7 @@
    "cur": "USD",
    "n": "Final Wholesale Inventories m/m",
    "im": 1,
-   "f": "0.9%",
+   "f": "0.8%",
    "p": "0.9%",
    "a": ""
   },
@@ -637,7 +646,7 @@
    "cur": "JPY",
    "n": "PPI y/y",
    "im": 1,
-   "f": "7.2%",
+   "f": "7.1%",
    "p": "7.1%",
    "a": ""
   },
@@ -646,7 +655,7 @@
    "cur": "GBP",
    "n": "RICS House Price Balance",
    "im": 1,
-   "f": "-38%",
+   "f": "-37%",
    "p": "-36%",
    "a": ""
   },
@@ -754,7 +763,7 @@
    "cur": "USD",
    "n": "Unemployment Claims",
    "im": 1,
-   "f": "193K",
+   "f": "192K",
    "p": "181K",
    "a": ""
   },
@@ -781,7 +790,7 @@
    "cur": "USD",
    "n": "Federal Budget Balance",
    "im": 1,
-   "f": "",
+   "f": "-264.7B",
    "p": "-404.1B",
    "a": ""
   },
@@ -792,6 +801,15 @@
    "im": 1,
    "f": "",
    "p": "54.9",
+   "a": ""
+  },
+  {
+   "t": 1796947380000,
+   "cur": "AUD",
+   "n": "Mid-Year Economic and Fiscal Outlook",
+   "im": 1,
+   "f": "",
+   "p": "",
    "a": ""
   },
   {
@@ -808,7 +826,7 @@
    "cur": "GBP",
    "n": "Construction Output m/m",
    "im": 1,
-   "f": "-0.4%",
+   "f": "-0.3%",
    "p": "0.8%",
    "a": ""
   },
@@ -835,7 +853,7 @@
    "cur": "GBP",
    "n": "Industrial Production m/m",
    "im": 1,
-   "f": "0.0%",
+   "f": "-0.1%",
    "p": "0.3%",
    "a": ""
   },
@@ -844,7 +862,7 @@
    "cur": "GBP",
    "n": "Manufacturing Production m/m",
    "im": 1,
-   "f": "0.1%",
+   "f": "0.0%",
    "p": "0.7%",
    "a": ""
   },
@@ -862,7 +880,7 @@
    "cur": "EUR",
    "n": "Italian Industrial Production m/m",
    "im": 1,
-   "f": "-0.3%",
+   "f": "-0.2%",
    "p": "1.2%",
    "a": ""
   },

@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796679944813,
+ "fetchedAt": 1796715407560,
  "source": "ForexFactory",
  "events": [
   {
@@ -243,6 +243,24 @@
    "im": 1,
    "f": "",
    "p": "-15",
+   "a": ""
+  },
+  {
+   "t": 1796697000000,
+   "cur": "CNY",
+   "n": "Trade Balance",
+   "im": 1,
+   "f": "810B",
+   "p": "713B",
+   "a": ""
+  },
+  {
+   "t": 1796697000000,
+   "cur": "CNY",
+   "n": "USD-Denominated Trade Balance",
+   "im": 1,
+   "f": "120.4B",
+   "p": "105.3B",
    "a": ""
   },
   {

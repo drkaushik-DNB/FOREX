@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796715407560,
+ "fetchedAt": 1796761056890,
  "source": "ForexFactory",
  "events": [
   {
@@ -354,6 +354,15 @@
    "a": ""
   },
   {
+   "t": 1796724120000,
+   "cur": "GBP",
+   "n": "10-y Bond Auction",
+   "im": 1,
+   "f": "",
+   "p": "5.27|3.4",
+   "a": ""
+  },
+  {
    "t": 1796725980000,
    "cur": "GBP",
    "n": "10-y Bond Auction",
@@ -372,12 +381,21 @@
    "a": ""
   },
   {
+   "t": 1796735640000,
+   "cur": "USD",
+   "n": "ADP Weekly Employment Change",
+   "im": 1,
+   "f": "",
+   "p": "21.0K",
+   "a": ""
+  },
+  {
    "t": 1796735700000,
    "cur": "USD",
    "n": "ADP Weekly Employment Change",
    "im": 1,
    "f": "",
-   "p": "",
+   "p": "16.5K",
    "a": ""
   },
   {
@@ -423,6 +441,15 @@
    "im": 1,
    "f": "-119.3B",
    "p": "-105.0B",
+   "a": ""
+  },
+  {
+   "t": 1796740200000,
+   "cur": "USD",
+   "n": "Treasury Sec Bessent Speaks",
+   "im": 2,
+   "f": "",
+   "p": "",
    "a": ""
   },
   {
@@ -592,7 +619,7 @@
    "cur": "USD",
    "n": "Crude Oil Inventories",
    "im": 1,
-   "f": "",
+   "f": "1.5M",
    "p": "3.3M",
    "a": ""
   },

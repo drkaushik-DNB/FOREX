@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797073157223,
+ "fetchedAt": 1797130011090,
  "source": "ForexFactory",
  "events": [
   {
@@ -759,12 +759,12 @@
    "a": ""
   },
   {
-   "t": 1796929200000,
-   "cur": "USD",
-   "n": "Federal Budget Balance",
+   "t": 1796938200000,
+   "cur": "AUD",
+   "n": "Mid-Year Economic and Fiscal Outlook",
    "im": 1,
-   "f": "-264.7B",
-   "p": "-404.1B",
+   "f": "",
+   "p": "",
    "a": ""
   },
   {
@@ -774,24 +774,6 @@
    "im": 1,
    "f": "",
    "p": "54.9",
-   "a": ""
-  },
-  {
-   "t": 1796938200000,
-   "cur": "AUD",
-   "n": "Mid-Year Economic and Fiscal Outlook",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1796947380000,
-   "cur": "AUD",
-   "n": "Mid-Year Economic and Fiscal Outlook",
-   "im": 1,
-   "f": "",
-   "p": "",
    "a": ""
   },
   {

@@ -1,25 +1,7 @@
 {
- "fetchedAt": 1797182800439,
+ "fetchedAt": 1797234235184,
  "source": "ForexFactory",
  "events": [
-  {
-   "t": 1797015600000,
-   "cur": "USD",
-   "n": "FOMC Member Waller Speaks",
-   "im": 2,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1797016500000,
-   "cur": "USD",
-   "n": "FOMC Member Cook Speaks",
-   "im": 1,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
   {
    "t": 1797197400000,
    "cur": "NZD",

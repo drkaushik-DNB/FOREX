@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797234235184,
+ "fetchedAt": 1797310658911,
  "source": "ForexFactory",
  "events": [
   {
@@ -54,6 +54,24 @@
    "im": 1,
    "f": "-40",
    "p": "-45",
+   "a": ""
+  },
+  {
+   "t": 1797238920000,
+   "cur": "CNY",
+   "n": "M2 Money Supply y/y",
+   "im": 1,
+   "f": "7.1%",
+   "p": "7.1%",
+   "a": ""
+  },
+  {
+   "t": 1797238920000,
+   "cur": "CNY",
+   "n": "New Loans",
+   "im": 1,
+   "f": "220B",
+   "p": "-100B",
    "a": ""
   },
   {
@@ -187,7 +205,7 @@
    "cur": "CNY",
    "n": "Fixed Asset Investment ytd/y",
    "im": 1,
-   "f": "-8.3%",
+   "f": "-8.4%",
    "p": "-8.1%",
    "a": ""
   },
@@ -196,7 +214,7 @@
    "cur": "CNY",
    "n": "Industrial Production y/y",
    "im": 1,
-   "f": "4.9%",
+   "f": "5.0%",
    "p": "4.8%",
    "a": ""
   },
@@ -277,7 +295,7 @@
    "cur": "CHF",
    "n": "PPI m/m",
    "im": 1,
-   "f": "0.8%",
+   "f": "0.4%",
    "p": "0.9%",
    "a": ""
   },
@@ -286,7 +304,7 @@
    "cur": "EUR",
    "n": "Industrial Production m/m",
    "im": 1,
-   "f": "-0.3%",
+   "f": "-0.1%",
    "p": "0.2%",
    "a": ""
   },
@@ -295,7 +313,7 @@
    "cur": "EUR",
    "n": "German ZEW Economic Sentiment",
    "im": 1,
-   "f": "31.2",
+   "f": "31.5",
    "p": "35.6",
    "a": ""
   },
@@ -304,7 +322,7 @@
    "cur": "EUR",
    "n": "ZEW Economic Sentiment",
    "im": 1,
-   "f": "23.5",
+   "f": "23.3",
    "p": "26.5",
    "a": ""
   },
@@ -322,7 +340,7 @@
    "cur": "CAD",
    "n": "Housing Starts",
    "im": 1,
-   "f": "245K",
+   "f": "248K",
    "p": "245K",
    "a": ""
   },
@@ -340,7 +358,7 @@
    "cur": "CAD",
    "n": "Wholesale Sales m/m",
    "im": 1,
-   "f": "-1.8%",
+   "f": "-1.7%",
    "p": "0.7%",
    "a": ""
   },
@@ -358,7 +376,7 @@
    "cur": "USD",
    "n": "PPI m/m",
    "im": 3,
-   "f": "-0.2%",
+   "f": "-0.1%",
    "p": "0.3%",
    "a": ""
   },
@@ -367,7 +385,7 @@
    "cur": "USD",
    "n": "Empire State Manufacturing Index",
    "im": 1,
-   "f": "10.3",
+   "f": "10.4",
    "p": "7.8",
    "a": ""
   },
@@ -430,7 +448,7 @@
    "cur": "USD",
    "n": "TIC Long-Term Purchases",
    "im": 1,
-   "f": "",
+   "f": "164.2B",
    "p": "155.3B",
    "a": ""
   },
@@ -448,7 +466,7 @@
    "cur": "NZD",
    "n": "Current Account",
    "im": 1,
-   "f": "-9.30B",
+   "f": "-9.14B",
    "p": "-1.67B",
    "a": ""
   },
@@ -493,7 +511,7 @@
    "cur": "JPY",
    "n": "Trade Balance",
    "im": 1,
-   "f": "-0.81T",
+   "f": "-0.78T",
    "p": "-0.77T",
    "a": ""
   },
@@ -565,7 +583,7 @@
    "cur": "EUR",
    "n": "French Flash Manufacturing PMI",
    "im": 2,
-   "f": "48.0",
+   "f": "47.9",
    "p": "47.9",
    "a": ""
   },
@@ -592,7 +610,7 @@
    "cur": "EUR",
    "n": "German Flash Services PMI",
    "im": 2,
-   "f": "54.7",
+   "f": "54.6",
    "p": "54.0",
    "a": ""
   },
@@ -646,7 +664,7 @@
    "cur": "EUR",
    "n": "Italian Trade Balance",
    "im": 1,
-   "f": "3.22B",
+   "f": "2.87B",
    "p": "2.08B",
    "a": ""
   },
@@ -700,7 +718,7 @@
    "cur": "USD",
    "n": "Capacity Utilization Rate",
    "im": 1,
-   "f": "76.8%",
+   "f": "76.7%",
    "p": "76.4%",
    "a": ""
   },
@@ -736,7 +754,7 @@
    "cur": "USD",
    "n": "Business Inventories m/m",
    "im": 1,
-   "f": "0.6%",
+   "f": "0.7%",
    "p": "0.5%",
    "a": ""
   },
@@ -745,7 +763,7 @@
    "cur": "USD",
    "n": "NAHB Housing Market Index",
    "im": 1,
-   "f": "25",
+   "f": "26",
    "p": "25",
    "a": ""
   },
@@ -781,7 +799,7 @@
    "cur": "AUD",
    "n": "Employment Change",
    "im": 3,
-   "f": "20.5K",
+   "f": "23.0K",
    "p": "-43.5K",
    "a": ""
   },
@@ -853,7 +871,7 @@
    "cur": "GBP",
    "n": "MPC Official Bank Rate Votes",
    "im": 3,
-   "f": "6-0-3",
+   "f": "5-0-4",
    "p": "9-0-0",
    "a": ""
   },
@@ -889,7 +907,7 @@
    "cur": "CAD",
    "n": "Foreign Securities Purchases",
    "im": 1,
-   "f": "",
+   "f": "15.48B",
    "p": "19.46B",
    "a": ""
   },
@@ -898,7 +916,7 @@
    "cur": "CAD",
    "n": "IPPI m/m",
    "im": 1,
-   "f": "-0.2%",
+   "f": "-0.1%",
    "p": "0.3%",
    "a": ""
   },
@@ -916,7 +934,7 @@
    "cur": "CAD",
    "n": "RMPI m/m",
    "im": 1,
-   "f": "-2.2%",
+   "f": "-2.3%",
    "p": "-1.0%",
    "a": ""
   },
@@ -925,7 +943,7 @@
    "cur": "USD",
    "n": "Philly Fed Manufacturing Index",
    "im": 2,
-   "f": "11.8",
+   "f": "12.3",
    "p": "6.3",
    "a": ""
   },
@@ -979,7 +997,7 @@
    "cur": "USD",
    "n": "Pending Home Sales m/m",
    "im": 1,
-   "f": "1.0%",
+   "f": "-0.1%",
    "p": "-4.7%",
    "a": ""
   },
@@ -1096,7 +1114,7 @@
    "cur": "GBP",
    "n": "Retail Sales m/m",
    "im": 2,
-   "f": "-0.2%",
+   "f": "-0.3%",
    "p": "0.7%",
    "a": ""
   },
@@ -1141,7 +1159,7 @@
    "cur": "CAD",
    "n": "Retail Sales m/m",
    "im": 1,
-   "f": "-1.2%",
+   "f": "-1.4%",
    "p": "0.8%",
    "a": ""
   },
@@ -1150,7 +1168,7 @@
    "cur": "USD",
    "n": "Current Account",
    "im": 1,
-   "f": "-324B",
+   "f": "-327B",
    "p": "-246B",
    "a": ""
   },

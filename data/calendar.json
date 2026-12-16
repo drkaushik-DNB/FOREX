@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797382973237,
+ "fetchedAt": 1797423489669,
  "source": "ForexFactory",
  "events": [
   {
@@ -67,24 +67,6 @@
   },
   {
    "t": 1797238920000,
-   "cur": "CNY",
-   "n": "New Loans",
-   "im": 1,
-   "f": "220B",
-   "p": "-100B",
-   "a": ""
-  },
-  {
-   "t": 1797238980000,
-   "cur": "CNY",
-   "n": "M2 Money Supply y/y",
-   "im": 1,
-   "f": "7.1%",
-   "p": "7.1%",
-   "a": ""
-  },
-  {
-   "t": 1797238980000,
    "cur": "CNY",
    "n": "New Loans",
    "im": 1,

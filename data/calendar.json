@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797423489669,
+ "fetchedAt": 1797457202073,
  "source": "ForexFactory",
  "events": [
   {
@@ -99,15 +99,6 @@
    "im": 3,
    "f": "1.9%",
    "p": "1.8%",
-   "a": ""
-  },
-  {
-   "t": 1797255000000,
-   "cur": "CAD",
-   "n": "Common CPI y/y",
-   "im": 2,
-   "f": "2.6%",
-   "p": "2.5%",
    "a": ""
   },
   {
@@ -799,7 +790,7 @@
    "cur": "AUD",
    "n": "Employment Change",
    "im": 3,
-   "f": "23.0K",
+   "f": "21.5K",
    "p": "-43.5K",
    "a": ""
   },
@@ -826,7 +817,7 @@
    "cur": "EUR",
    "n": "German ifo Business Climate",
    "im": 1,
-   "f": "90.7",
+   "f": "90.9",
    "p": "90.6",
    "a": ""
   },

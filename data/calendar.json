@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797557158229,
+ "fetchedAt": 1797580989280,
  "source": "ForexFactory",
  "events": [
   {
@@ -1044,6 +1044,24 @@
    "im": 1,
    "f": "-21",
    "p": "-22",
+   "a": ""
+  },
+  {
+   "t": 1797562380000,
+   "cur": "JPY",
+   "n": "BOJ Policy Rate",
+   "im": 3,
+   "f": "<1.50%",
+   "p": "<1.25%",
+   "a": ""
+  },
+  {
+   "t": 1797562380000,
+   "cur": "JPY",
+   "n": "Monetary Policy Statement",
+   "im": 3,
+   "f": "",
+   "p": "",
    "a": ""
   },
   {

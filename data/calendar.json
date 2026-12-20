@@ -1,70 +1,7 @@
 {
- "fetchedAt": 1797753391658,
+ "fetchedAt": 1797776619430,
  "source": "ForexFactory",
  "events": [
-  {
-   "t": 1797584400000,
-   "cur": "EUR",
-   "n": "Current Account",
-   "im": 1,
-   "f": "10.2B",
-   "p": "12.5B",
-   "a": ""
-  },
-  {
-   "t": 1797591600000,
-   "cur": "GBP",
-   "n": "CBI Industrial Order Expectations",
-   "im": 1,
-   "f": "-13",
-   "p": "-12",
-   "a": ""
-  },
-  {
-   "t": 1797592500000,
-   "cur": "EUR",
-   "n": "EU Economic Summit",
-   "im": 2,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1797600600000,
-   "cur": "CAD",
-   "n": "Core Retail Sales m/m",
-   "im": 1,
-   "f": "-1.1%",
-   "p": "1.0%",
-   "a": ""
-  },
-  {
-   "t": 1797600600000,
-   "cur": "CAD",
-   "n": "Retail Sales m/m",
-   "im": 1,
-   "f": "-1.4%",
-   "p": "0.8%",
-   "a": ""
-  },
-  {
-   "t": 1797600600000,
-   "cur": "USD",
-   "n": "Current Account",
-   "im": 1,
-   "f": "-328B",
-   "p": "-246B",
-   "a": ""
-  },
-  {
-   "t": 1797602400000,
-   "cur": "EUR",
-   "n": "Belgian NBB Business Climate",
-   "im": 1,
-   "f": "-14.1",
-   "p": "-14.7",
-   "a": ""
-  },
   {
    "t": 1797606000000,
    "cur": "USD",

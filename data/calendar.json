@@ -1,34 +1,7 @@
 {
- "fetchedAt": 1797776619430,
+ "fetchedAt": 1797794131836,
  "source": "ForexFactory",
  "events": [
-  {
-   "t": 1797606000000,
-   "cur": "USD",
-   "n": "Revised UoM Consumer Sentiment",
-   "im": 2,
-   "f": "55.8",
-   "p": "55.7",
-   "a": ""
-  },
-  {
-   "t": 1797606000000,
-   "cur": "USD",
-   "n": "Revised UoM Inflation Expectations",
-   "im": 2,
-   "f": "",
-   "p": "3.5%",
-   "a": ""
-  },
-  {
-   "t": 1797606000000,
-   "cur": "USD",
-   "n": "CB Leading Index m/m",
-   "im": 1,
-   "f": "-0.1%",
-   "p": "-0.3%",
-   "a": ""
-  },
   {
    "t": 1797813000000,
    "cur": "AUD",

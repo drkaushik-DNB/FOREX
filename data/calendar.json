@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797938638755,
+ "fetchedAt": 1797966735887,
  "source": "ForexFactory",
  "events": [
   {
@@ -201,6 +201,15 @@
    "a": ""
   },
   {
+   "t": 1798009200000,
+   "cur": "EUR",
+   "n": "German Import Prices m/m",
+   "im": 1,
+   "f": "-0.4%",
+   "p": "1.8%",
+   "a": ""
+  },
+  {
    "t": 1798009320000,
    "cur": "CNY",
    "n": "Foreign Direct Investment ytd/y",
@@ -268,7 +277,7 @@
    "cur": "USD",
    "n": "Durable Goods Orders m/m",
    "im": 1,
-   "f": "-0.5%",
+   "f": "-0.7%",
    "p": "0.2%",
    "a": ""
   },
@@ -304,7 +313,7 @@
    "cur": "USD",
    "n": "Crude Oil Inventories",
    "im": 1,
-   "f": "",
+   "f": "-0.9M",
    "p": "-2.1M",
    "a": ""
   },
@@ -313,7 +322,7 @@
    "cur": "USD",
    "n": "Natural Gas Storage",
    "im": 1,
-   "f": "",
+   "f": "-100B",
    "p": "-55B",
    "a": ""
   },

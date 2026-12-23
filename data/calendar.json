@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798009669986,
+ "fetchedAt": 1798040572455,
  "source": "ForexFactory",
  "events": [
   {
@@ -291,6 +291,15 @@
    "a": ""
   },
   {
+   "t": 1798032600000,
+   "cur": "USD",
+   "n": "Unemployment Claims",
+   "im": 1,
+   "f": "190K",
+   "p": "181K",
+   "a": ""
+  },
+  {
    "t": 1798038000000,
    "cur": "USD",
    "n": "New Home Sales",
@@ -351,6 +360,15 @@
    "im": 0,
    "f": "",
    "p": "",
+   "a": ""
+  },
+  {
+   "t": 1798095720000,
+   "cur": "CNY",
+   "n": "Foreign Direct Investment ytd/y",
+   "im": 1,
+   "f": "",
+   "p": "-2.4%",
    "a": ""
   },
   {

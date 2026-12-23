@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797985384608,
+ "fetchedAt": 1798009669986,
  "source": "ForexFactory",
  "events": [
   {
@@ -36,15 +36,6 @@
    "im": 1,
    "f": "",
    "p": "5.0%",
-   "a": ""
-  },
-  {
-   "t": 1797836520000,
-   "cur": "CNY",
-   "n": "Foreign Direct Investment ytd/y",
-   "im": 1,
-   "f": "",
-   "p": "-2.4%",
    "a": ""
   },
   {

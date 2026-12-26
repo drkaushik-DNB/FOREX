@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798238754738,
+ "fetchedAt": 1798253692343,
  "source": "ForexFactory",
  "events": [
   {
@@ -324,15 +324,6 @@
    "im": 1,
    "f": "4.0%",
    "p": "4.2%",
-   "a": ""
-  },
-  {
-   "t": 1798074300000,
-   "cur": "JPY",
-   "n": "BOJ Gov Ueda Speaks",
-   "im": 3,
-   "f": "",
-   "p": "",
    "a": ""
   },
   {

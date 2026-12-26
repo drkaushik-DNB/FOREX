@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798278287365,
+ "fetchedAt": 1798301754574,
  "source": "ForexFactory",
  "events": [
   {
@@ -342,15 +342,6 @@
    "im": 0,
    "f": "",
    "p": "",
-   "a": ""
-  },
-  {
-   "t": 1798119000000,
-   "cur": "USD",
-   "n": "Unemployment Claims",
-   "im": 1,
-   "f": "190K",
-   "p": "181K",
    "a": ""
   },
   {

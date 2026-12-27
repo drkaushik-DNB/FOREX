@@ -1,43 +1,7 @@
 {
- "fetchedAt": 1798354985160,
+ "fetchedAt": 1798381637899,
  "source": "ForexFactory",
  "events": [
-  {
-   "t": 1798185600000,
-   "cur": "GBP",
-   "n": "Bank Holiday",
-   "im": 0,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1798189200000,
-   "cur": "CNY",
-   "n": "Foreign Direct Investment ytd/y",
-   "im": 1,
-   "f": "",
-   "p": "-2.4%",
-   "a": ""
-  },
-  {
-   "t": 1798203600000,
-   "cur": "CAD",
-   "n": "Bank Holiday",
-   "im": 0,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
-  {
-   "t": 1798203600000,
-   "cur": "USD",
-   "n": "Bank Holiday",
-   "im": 0,
-   "f": "",
-   "p": "",
-   "a": ""
-  },
   {
    "t": 1798401600000,
    "cur": "NZD",

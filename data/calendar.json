@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798564150369,
+ "fetchedAt": 1798586852457,
  "source": "ForexFactory",
  "events": [
   {
@@ -178,7 +178,7 @@
    "cur": "USD",
    "n": "Crude Oil Inventories",
    "im": 1,
-   "f": "-0.5M",
+   "f": "0.5M",
    "p": "0.8M",
    "a": ""
   },
@@ -241,7 +241,7 @@
    "cur": "USD",
    "n": "Natural Gas Storage",
    "im": 1,
-   "f": "",
+   "f": "-92B",
    "p": "-101B",
    "a": ""
   },

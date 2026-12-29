@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798474986841,
+ "fetchedAt": 1798506011300,
  "source": "ForexFactory",
  "events": [
   {
@@ -124,7 +124,7 @@
    "cur": "GBP",
    "n": "Nationwide HPI m/m",
    "im": 1,
-   "f": "",
+   "f": "-0.1%",
    "p": "-0.2%",
    "a": ""
   },
@@ -169,7 +169,7 @@
    "cur": "USD",
    "n": "Chicago PMI",
    "im": 1,
-   "f": "56.1",
+   "f": "56.2",
    "p": "57.4",
    "a": ""
   },
@@ -205,7 +205,7 @@
    "cur": "CNY",
    "n": "Manufacturing PMI",
    "im": 1,
-   "f": "49.3",
+   "f": "49.4",
    "p": "49.4",
    "a": ""
   },
@@ -232,7 +232,7 @@
    "cur": "USD",
    "n": "Unemployment Claims",
    "im": 1,
-   "f": "189K",
+   "f": "188K",
    "p": "181K",
    "a": ""
   },

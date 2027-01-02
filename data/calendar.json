@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1798860063057,
+ "fetchedAt": 1798888798274,
  "source": "ForexFactory",
  "events": [
   {
@@ -340,6 +340,15 @@
    "cur": "USD",
    "n": "Bank Holiday",
    "im": 0,
+   "f": "",
+   "p": "",
+   "a": ""
+  },
+  {
+   "t": 1798898400000,
+   "cur": "USD",
+   "n": "President Trump Speaks",
+   "im": 2,
    "f": "",
    "p": "",
    "a": ""
